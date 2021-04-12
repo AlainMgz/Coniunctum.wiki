@@ -2,7 +2,7 @@ Welcome to the Coniunctum wiki!
 
 Here I'll do my best to describe how to use and install this Python Blockchain. A few pieces of information before we begin : 
 1. This is not intended for commercial use, rather for educational purposes.
-2. It works on every system supporting Python 3+ and therefore pip.
+2. It works on every system supporting Python 3+ and therefore pip (tested on Linux, Windows, Android with Termux, should also work on Mac).
 3. Contributions and suggestions are always welcome.
 4. You can check the whitepaper of this project [here](https://mega.nz/file/Dpw02SJI#MSTTIg6L9TAcZq1A4736r-a-bEjTGkf9X99nAW-J6-U) for more details on how it operates.
 
