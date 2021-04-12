@@ -1,4 +1,4 @@
-### Alain Magazin | Python and Haskell/Plutus student.
+### Alain Magazin | Python and Haskell/Plutus student
 
 - Contact : 
   - Email : airwaks98701@protonmail.ch
