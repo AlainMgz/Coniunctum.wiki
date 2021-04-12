@@ -1,0 +1,26 @@
+Welcome to the Coniunctum wiki!
+
+Here I'll do my best to describe how to use and install this Python Blockchain. A few information before we begin : 
+1. This is not intended for commercial use, rather for educational purposes.
+2. It works on every system supporting Python 3+ and therefore pip.
+3. Contributions and suggestions are always welcome.
+4. You can check the whitepaper of this project [here](https://mega.nz/file/Dpw02SJI#MSTTIg6L9TAcZq1A4736r-a-bEjTGkf9X99nAW-J6-U) for more details on how it operates.
+
+***
+
+### So let's start with the install process
+* First make sure you have Python 3+ installed and working. You need to be able to run the command `python3 -V` without an error. Notice that we use `python3` and not `python` so carefully make sure that it works correctly.
+* Then, make sure you have a static IP address if you want this client to be a node or a miner (simple wallets don't need static IP).
+* (Optional) Create a virtual Python environment with your favorite tool.
+* Download the latest install archive from [here](https://github.com/AlainMgz/Coniunctum/releases/)
+* Extract it where you created you virtual environment (if you have one, otherwise extract it where you want it to be installed). Make sure to delete or move the install archive from where all the source code is.
+* As of release 0.2 Alpha, this blockchain only works on local networks, so if you are installing the first client of your local network, you will have to do some configuration
+  1. > Modify the `source_data/ip_file.json` file and there put the IP address of your first client (this first client needs to be either a node or a miner so you have to have a static IP here).
+  2. > This will tell the client to initialize a new blockchain when started. After setting up your first client, you will get a custom install archive, suited for your network that you can use to install the client on other machines of your network without having to modify the `source_data/ip_file.json` file.
+* Install the required pip packages with `python3 -m pip install -r requirements.txt`
+* Run the client with `python3 coniunctum.py`. It will setup your client and close the client when the setup is complete
+* You can now run your client normally with `python3 coniunctum.py`
+***
+### Using the Coniunctum Client
+* After setting up, you can run your client normally. You will be greeted with a menu with several possibilities depending on what role did you choose at setup.
+* Important notice : while in the menu, even if some information gets printed to the screen (like block received information) you are still able to interact with the menu by entering the possible inputs.
