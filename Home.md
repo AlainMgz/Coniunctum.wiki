@@ -1,6 +1,6 @@
 Welcome to the Coniunctum wiki!
 
-Here I'll do my best to describe how to use and install this Python Blockchain. A few information before we begin : 
+Here I'll do my best to describe how to use and install this Python Blockchain. A few pieces of information before we begin : 
 1. This is not intended for commercial use, rather for educational purposes.
 2. It works on every system supporting Python 3+ and therefore pip.
 3. Contributions and suggestions are always welcome.
@@ -8,9 +8,9 @@ Here I'll do my best to describe how to use and install this Python Blockchain. 
 
 ***
 
-### So let's start with the install process
-* First make sure you have Python 3+ installed and working. You need to be able to run the command `python3 -V` without an error. Notice that we use `python3` and not `python` so carefully make sure that it works correctly.
-* Then, make sure you have a static IP address if you want this client to be a node or a miner (simple wallets don't need static IP).
+### So let's start with the installation process
+* First make sure you have Python 3+ installed and working. You need to be able to run the command `python3 -V` without any error. Notice that we use `python3` and not `python` so carefully make sure that it works correctly.
+* Then, make sure you have a static IP address if you want this client to be a node or a miner (simple wallets don't need a static IP).
 * (Optional) Create a virtual Python environment with your favorite tool.
 * Download the latest install archive from [here](https://github.com/AlainMgz/Coniunctum/releases/)
 * Extract it where you created you virtual environment (if you have one, otherwise extract it where you want it to be installed). Make sure to delete or move the install archive from where all the source code is.
@@ -22,5 +22,5 @@ Here I'll do my best to describe how to use and install this Python Blockchain. 
 * You can now run your client normally with `python3 coniunctum.py`
 ***
 ### Using the Coniunctum Client
-* After setting up, you can run your client normally. You will be greeted with a menu with several possibilities depending on what role did you choose at setup.
+* After setting up, you can run your client normally. You will be greeted with a menu with several entries depending on what role did you choose at setup.
 * Important notice : while in the menu, even if some information gets printed to the screen (like block received information) you are still able to interact with the menu by entering the possible inputs.
