@@ -1,4 +1,4 @@
-Welcome to the Coniunctum wiki!
+### Welcome to the Coniunctum wiki!
 
 Here I'll do my best to describe how to use and install this Python Blockchain. A few pieces of information before we begin : 
 1. This is not intended for commercial use, rather for educational purposes.
