@@ -22,7 +22,7 @@ Here I'll do my best to describe how to use and install this Python Blockchain. 
   * Run `nix-build` to install the client
   * Run `nix-shell` to enter the nix environment
   * Now the `coniunctum` command should be available, run it to start the client
-  * Repeat the last two steps when you to run the client.
+  * Repeat the last two steps when you want to run the client.
 - ### Build the client from source
   * First make sure you have Python 3+ installed and working. You need to be able to run the command `python3 -V` without any error. Notice that we use `python3` and not `python` so carefully make sure that it works correctly.
   * Then, make sure you have a static IP address if you want this client to be a node or a miner (simple wallets don't need a static IP).
