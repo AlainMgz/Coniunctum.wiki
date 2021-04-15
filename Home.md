@@ -29,7 +29,7 @@ Here I'll do my best to describe how to use and install this Python Blockchain. 
   * (Optional) Create a virtual Python environment with your favorite tool.
   * Download the latest install archive from [here](https://github.com/AlainMgz/Coniunctum/releases/)
   * Extract it where you created you virtual environment (if you have one, otherwise extract it where you want it to be installed). Make sure to delete or move the install archive from where all the source code is.
-  * As of release 0.2 Alpha, this blockchain only works on local networks, so if you are installing the first client of your local network, you will have to do some configuration
+  * [ Running the client for the first time on your local network ] As of release 0.2 Alpha, this blockchain only works on local networks, so if you are installing the first client of your local network, you will have to do some configuration
     1. > Modify the `source_data/ip_file.json` file and there put the IP address of your first client (this first client needs to be either a node or a miner so you have to have a static IP here).
     2. > This will tell the client to initialize a new blockchain when started. After setting up your first client, you will get a custom install archive, suited for your network that you can use to install the client on other machines of your network without having to modify the `source_data/ip_file.json` file.
   * Install the required pip packages with `python3 -m pip install -r requirements.txt`
