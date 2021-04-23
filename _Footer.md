@@ -1,7 +1,7 @@
 ### Alain Magazin | Python and Haskell/Plutus student
 
 - Contact : 
-  - Email : airwaks98701@protonmail.ch
+  - Email : alain.magazin@outlook.com
   - Twitter : @adotmgz
 
 - Donations : 
